@@ -1,1 +1,1 @@
-Welcome to the slack-test wiki!
+Welcome to the wiki!
